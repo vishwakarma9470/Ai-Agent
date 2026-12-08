@@ -232,7 +232,7 @@ python upload_short.py --privacy private --delay-hours 0
 
 ## Author
 
-Built by **Manish Vishwakarma** ([meurix.ai](https://meurix.ai) | [@vishwakarma9470](https://github.com/vishwakarma9470))
+Built by **Manish Vishwakarma** ( [@vishwakarma9470](https://github.com/vishwakarma9470))
 
 ## License
 
